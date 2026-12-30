@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[lang='ta'] body {
+  font-family: 'Instrument Sans', 'Noto Sans Tamil', sans-serif;
+}
+
+html[lang='ta'] .font-headline,
+html[lang='ta'] .font-display {
+  font-family: 'Noto Sans Tamil', 'Alata', sans-serif;
+}
+
+/* Smooth organic motion */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-enter {
+  animation: fadeInUp 240ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+/* Leaflet map z-index play nicely with sticky nav/modals */
+.leaflet-container {
+  z-index: 10;
+  font-family: 'Instrument Sans', 'Noto Sans Tamil', sans-serif;
+}
+
+.foodshare-input {
+  @apply w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-outline transition-colors focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20;
+}
+
+.foodshare-label {
+  @apply mb-1.5 block font-label text-label-sm text-light-on-surface-variant;
+}
+
+.foodshare-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-5 py-2.5 font-label text-label-lg text-light-on-primary transition-colors hover:bg-light-primary-container disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.foodshare-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-light-secondary px-5 py-2.5 font-label text-label-lg text-light-on-secondary transition-opacity hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.foodshare-btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-5 py-2.5 font-label text-label-lg text-light-primary transition-colors hover:bg-light-surface-container-low disabled:cursor-not-allowed disabled:opacity-50;
+}
